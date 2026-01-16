@@ -1,6 +1,6 @@
 {
   "name": "@serverize/sandbox",
-  "version": "0.61.0",
+  "version": "0.62.0",
   "type": "module",
   "main": "./dist/index.js",
   "module": "./dist/index.js",
@@ -10,7 +10,7 @@
     "access": "public"
   },
   "dependencies": {
-    "@serverize/docker": "0.61.0"
+    "@serverize/docker": "0.62.0"
   },
   "exports": {
     "./package.json": "./package.json",
