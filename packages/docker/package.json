@@ -1,6 +1,6 @@
 {
   "name": "@serverize/docker",
-  "version": "0.61.0",
+  "version": "0.62.0",
   "type": "module",
   "main": "./dist/index.js",
   "module": "./dist/index.js",
@@ -14,7 +14,7 @@
     "dockerode": "^4.0.2",
     "tar-stream": "^3.1.7",
     "esbuild": "^0.25.0",
-    "@serverize/utils": "0.61.0"
+    "@serverize/utils": "0.62.0"
   },
   "exports": {
     "./package.json": "./package.json",
