@@ -26,7 +26,7 @@ npx serverize setup angular
 1. Create a Dockerfile:
 
 ```dockerfile
-FROM node:20-alpine as builder
+FROM node:lts-alpine as builder
 WORKDIR /app
 COPY package*.json ./
 RUN npm install
@@ -67,7 +67,7 @@ For Angular, create an environment configuration:
 // src/environments/environment.ts
 export const environment = {
   production: true,
-  apiUrl: process.env['API_URL']
+  apiUrl: process.env['API_URL'],
 };
 ```
 

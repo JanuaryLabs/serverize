@@ -52,7 +52,7 @@ To put your project in a container, you need to create a Dockerfile in your proj
 In the root of your project, create a file named `Dockerfile` and add the following content:
 
 ```dockerfile title="Dockerfile"
-FROM node:alpine AS base
+FROM node:lts-alpine AS base
 
 # Install dependencies only when needed
 FROM base AS deps
