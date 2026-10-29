@@ -59,7 +59,7 @@ To put your Next.js project in a container, you need to create a Dockerfile in y
 In the root of your project, create a file named `Dockerfile` and add the following content:
 
 ```dockerfile title="Dockerfile"
-FROM node:alpine AS base
+FROM node:lts-alpine AS base
 RUN apk add --no-cache libc6-compat
 WORKDIR /app
 

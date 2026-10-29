@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
+
 import { nodejs } from './node';
 
 test('NodeJS Dockerfile generation', async (t) => {
@@ -38,10 +39,10 @@ test('NodeJS Dockerfile generation', async (t) => {
   await t.test('custom node version', () => {
     const result = nodejs({
       entrypoint: 'index.js',
-      version: '18-alpine',
+      version: 'lts-slim',
     });
 
     const content = result.print();
-    assert.match(content, /FROM.*node:18-alpine/);
+    assert.match(content, /FROM.*node:lts-slim/);
   });
 });

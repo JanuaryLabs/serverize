@@ -26,7 +26,7 @@ npx serverize setup react
 1. Create a Dockerfile in your project root:
 
 ```dockerfile
-FROM node:20-alpine as builder
+FROM node:lts-alpine as builder
 WORKDIR /app
 COPY package*.json ./
 RUN npm install

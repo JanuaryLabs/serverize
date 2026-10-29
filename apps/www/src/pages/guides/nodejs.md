@@ -40,7 +40,7 @@ In the root of your project, create a file named `Dockerfile` and add the follow
 
 ```dockerfile title="Dockerfile"
 # Stage 1: Install dependencies
-FROM node:alpine AS install
+FROM node:lts-alpine AS install
 
 WORKDIR /app
 COPY package*.json ./

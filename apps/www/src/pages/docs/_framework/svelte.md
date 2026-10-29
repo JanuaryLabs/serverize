@@ -26,7 +26,7 @@ npx serverize setup svelte
 1. Create a Dockerfile:
 
 ```dockerfile
-FROM node:20-alpine as builder
+FROM node:lts-alpine as builder
 WORKDIR /app
 COPY package*.json ./
 RUN npm install

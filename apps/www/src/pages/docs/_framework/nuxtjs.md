@@ -26,14 +26,14 @@ npx serverize setup nuxtjs
 1. Create a Dockerfile:
 
 ```dockerfile
-FROM node:20-alpine AS builder
+FROM node:lts-alpine AS builder
 WORKDIR /app
 COPY package*.json ./
 RUN npm install
 COPY . .
 RUN npm run build
 
-FROM node:20-alpine
+FROM node:lts-alpine
 WORKDIR /app
 COPY --from=builder /app/.output ./
 EXPOSE 3000
@@ -57,11 +57,11 @@ Set runtime config in your nuxt.config.ts:
 export default defineNuxtConfig({
   runtimeConfig: {
     public: {
-      apiBase: process.env.API_BASE
+      apiBase: process.env.API_BASE,
     },
-    dbUrl: process.env.DATABASE_URL
-  }
-})
+    dbUrl: process.env.DATABASE_URL,
+  },
+});
 ```
 
 Then set the variables:
