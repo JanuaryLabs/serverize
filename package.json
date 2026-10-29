@@ -194,5 +194,18 @@
   },
   "overrides": {
     "esbuild": "^0.25.0"
+  },
+  "allowScripts": {
+    "@firebase/util": true,
+    "cpu-features": true,
+    "esbuild": true,
+    "sharp": true,
+    "ssh2": true,
+    "@swc/core": false,
+    "core-js": false,
+    "fsevents": false,
+    "nx": false,
+    "protobufjs": false,
+    "msgpackr-extract": false
   }
 }
