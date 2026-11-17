@@ -10,7 +10,8 @@
     "access": "public"
   },
   "dependencies": {
-    "@serverize/docker": "0.62.0"
+    "@serverize/docker": "0.62.0",
+    "dockerode": "^4.0.2"
   },
   "exports": {
     "./package.json": "./package.json",
