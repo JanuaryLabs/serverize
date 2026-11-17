@@ -5,11 +5,11 @@ FROM node:lts-alpine AS builder
 WORKDIR /app
 
 # Copy lockfile and package.json files (using --parents preserves relative paths)
-# COPY package-lock.json* .
+COPY package-lock.json .
 COPY --parents **/package.json .
 
-# Install dependencies (you can use npm ci if a clean install is desired)
-RUN npm i --no-audit --no-fund
+# Install dependencies from the lockfile
+RUN npm ci --no-audit --no-fund
 
 # Copy the rest of your source code
 COPY . .
